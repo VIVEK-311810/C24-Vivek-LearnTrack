@@ -57,12 +57,12 @@ public class Main {
             System.out.println(MenuOptions.STUDENT_MANAGEMENT + ". Manage Students");
             System.out.println(MenuOptions.COURSE_MANAGEMENT + ". Manage Courses");
             System.out.println(MenuOptions.ENROLLMENT_MANAGEMENT + ". Manage Enrollments");
-            System.out.println("4. Manage Trainers");
-            System.out.println("5. View All Students");
-            System.out.println("6. View All Courses");
-            System.out.println("7. View All Trainers");
-            System.out.println("8. View All Enrollments");
-            System.out.println("9. Exit");
+            System.out.println(MenuOptions.TRAINER_MANAGEMENT + ". Manage Trainers");
+            System.out.println(MenuOptions.VIEW_ALL_STUDENTS_MAIN + ". View All Students");
+            System.out.println(MenuOptions.VIEW_ALL_COURSES_MAIN + ". View All Courses");
+            System.out.println(MenuOptions.VIEW_ALL_TRAINERS_MAIN + ". View All Trainers");
+            System.out.println(MenuOptions.VIEW_ALL_ENROLLMENTS_MAIN + ". View All Enrollments");
+            System.out.println(MenuOptions.EXIT + ". Exit");
             System.out.print("Select option: ");
 
             try {
@@ -77,22 +77,22 @@ public class Main {
                     case MenuOptions.ENROLLMENT_MANAGEMENT:
                         enrollmentMenu();
                         break;
-                    case 4:
+                    case MenuOptions.TRAINER_MANAGEMENT:
                         trainerMenu();
                         break;
-                    case 5:
+                    case MenuOptions.VIEW_ALL_STUDENTS_MAIN:
                         viewAllStudents();
                         break;
-                    case 6:
+                    case MenuOptions.VIEW_ALL_COURSES_MAIN:
                         viewAllCourses();
                         break;
-                    case 7:
+                    case MenuOptions.VIEW_ALL_TRAINERS_MAIN:
                         viewAllTrainers();
                         break;
-                    case 8:
+                    case MenuOptions.VIEW_ALL_ENROLLMENTS_MAIN:
                         viewAllEnrollments();
                         break;
-                    case 9:
+                    case MenuOptions.EXIT:
                         running = false;
                         System.out.println(AppConstants.GOODBYE_MESSAGE);
                         break;

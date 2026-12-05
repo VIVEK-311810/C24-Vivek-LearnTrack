@@ -4,7 +4,12 @@ public class MenuOptions {
     public static final int STUDENT_MANAGEMENT = 1;
     public static final int COURSE_MANAGEMENT = 2;
     public static final int ENROLLMENT_MANAGEMENT = 3;
-    public static final int EXIT = 4;
+    public static final int TRAINER_MANAGEMENT = 4;
+    public static final int VIEW_ALL_STUDENTS_MAIN = 5;
+    public static final int VIEW_ALL_COURSES_MAIN = 6;
+    public static final int VIEW_ALL_TRAINERS_MAIN = 7;
+    public static final int VIEW_ALL_ENROLLMENTS_MAIN = 8;
+    public static final int EXIT = 9;
 
     public static final int ADD_STUDENT = 1;
     public static final int VIEW_ALL_STUDENTS = 2;
