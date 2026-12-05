@@ -23,8 +23,12 @@ public class EnrollmentService {
     }
 
     public Enrollment enrollStudent(int studentId, int courseId, String dateStr) throws EntityNotFoundException, InvalidInputException {
-        studentService.findStudentById(studentId);
-        courseService.findCourseById(courseId);
+        if (!studentService.findStudentById(studentId).isActive()) {
+            throw new InvalidInputException("Student " + studentId + " is inactive and cannot enroll");
+        }
+        if (!courseService.findCourseById(courseId).isActive()) {
+            throw new InvalidInputException("Course " + courseId + " is not active");
+        }
 
         LocalDate enrollmentDate;
         try {
